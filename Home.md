@@ -1,3 +1,1 @@
 This is a new page!
-
-And this is an edit...
